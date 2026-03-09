@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/moaaz/Desktop/desktop%20folders/Me/Polystar%20internship/polystar%20code%201/MLFlow/mlruns/565498104851510115/e3f35318558943a4add4854f274f6a0d/artifacts
+end_time: 1757284613361
+entry_point_name: ''
+experiment_id: '565498104851510115'
+lifecycle_stage: active
+run_id: e3f35318558943a4add4854f274f6a0d
+run_name: sarima run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757284604432
+status: 3
+tags: []
+user_id: moaaz

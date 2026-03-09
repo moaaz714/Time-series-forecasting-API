@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/254202774197833438/models/m-67d1d272a2154d63aa6f314c34945c25/artifacts
+creation_timestamp: 1754627706795
+experiment_id: '254202774197833438'
+last_updated_timestamp: 1754627726372
+model_id: m-67d1d272a2154d63aa6f314c34945c25
+model_type: ''
+name: prophet_model
+source_run_id: 09ebadd1e50b4e57bdf2cf923f221387
+status: 2
+status_message: null

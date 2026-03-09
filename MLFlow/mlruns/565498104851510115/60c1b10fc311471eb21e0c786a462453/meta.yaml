@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/moaaz/Desktop/desktop%20folders/Me/Polystar%20internship/polystar%20code%201/MLFlow/mlruns/565498104851510115/60c1b10fc311471eb21e0c786a462453/artifacts
+end_time: 1757585993536
+entry_point_name: ''
+experiment_id: '565498104851510115'
+lifecycle_stage: active
+run_id: 60c1b10fc311471eb21e0c786a462453
+run_name: prophet air passenger run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757585986460
+status: 3
+tags: []
+user_id: moaaz

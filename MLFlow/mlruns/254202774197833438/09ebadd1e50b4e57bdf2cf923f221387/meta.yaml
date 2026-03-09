@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/254202774197833438/09ebadd1e50b4e57bdf2cf923f221387/artifacts
+deleted_time: 1754627760249
+end_time: 1754627726589
+entry_point_name: ''
+experiment_id: '254202774197833438'
+lifecycle_stage: deleted
+run_id: 09ebadd1e50b4e57bdf2cf923f221387
+run_name: prophet time series
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754627699520
+status: 3
+tags: []
+user_id: moaaz

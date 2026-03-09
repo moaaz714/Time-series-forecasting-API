@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/254202774197833438/362f74d0065840598485a68ae9833b89/artifacts
+deleted_time: 1754627580418
+end_time: 1754627552600
+entry_point_name: ''
+experiment_id: '254202774197833438'
+lifecycle_stage: deleted
+run_id: 362f74d0065840598485a68ae9833b89
+run_name: melodic-flea-232
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754627544933
+status: 4
+tags: []
+user_id: moaaz

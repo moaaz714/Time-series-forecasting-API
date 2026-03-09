@@ -1,0 +1,30 @@
+artifact_path: file:///C:/Users/moaaz/Desktop/desktop%20folders/Me/Polystar%20internship/polystar%20code%201/MLFlow/mlruns/565498104851510115/models/m-87947d6260b748f5b393f80b6d56e214/artifacts
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.1
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.2
+    streamable: false
+is_signature_from_type_hint: false
+mlflow_version: 3.1.4
+model_id: m-87947d6260b748f5b393f80b6d56e214
+model_size_bytes: 23008572
+model_uuid: m-87947d6260b748f5b393f80b6d56e214
+prompts: null
+run_id: 7be2cf51ea1349fb90889d257813022b
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "Boxcox", "required": true}]'
+  outputs: '[{"type": "double", "name": "predicted_mean", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-09-11 09:54:34.574392'

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/moaaz/Desktop/desktop%20folders/Me/Polystar%20internship/polystar%20code%201/MLFlow/mlruns/565498104851510115/models/m-abc5725df88b42079954f2d389d11cd5/artifacts
+creation_timestamp: 1757542580186
+experiment_id: '565498104851510115'
+last_updated_timestamp: 1757542588894
+model_id: m-abc5725df88b42079954f2d389d11cd5
+model_type: null
+name: puzzled-koi-496
+source_run_id: 77f4ba38edd148d4afb1f44206cbd75f
+status: 2
+status_message: null

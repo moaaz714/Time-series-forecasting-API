@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/moaaz/Desktop/desktop%20folders/Me/Polystar%20internship/polystar%20code%201/MLFlow/mlruns/565498104851510115/models/m-ceac38394079434ea0718ddd628f9c51/artifacts
+creation_timestamp: 1757296501940
+experiment_id: '565498104851510115'
+last_updated_timestamp: 1757296527294
+model_id: m-ceac38394079434ea0718ddd628f9c51
+model_type: null
+name: illustrious-croc-330
+source_run_id: 45f604eda83e4f0d9108b6b1855af37a
+status: 2
+status_message: null

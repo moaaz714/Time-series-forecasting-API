@@ -1,0 +1,7 @@
+digest: 4ae84181
+name: yosemite_table_clean
+profile: '{"num_rows": 11689, "num_elements": 23378}'
+schema: '{"mlflow_colspec": [{"type": "datetime", "name": "ds", "required": true},
+  {"type": "double", "name": "y", "required": true}]}'
+source: '{"url": "http://localhost:8123/yosemite_table_clean"}'
+source_type: http

@@ -1,0 +1,9 @@
+digest: 96c5d77f
+name: example_air_passengers
+profile: '{"num_rows": 143, "num_elements": 572}'
+schema: '{"mlflow_colspec": [{"type": "datetime", "name": "ds", "required": true},
+  {"type": "long", "name": "y", "required": true}, {"type": "double", "name": "Boxcox",
+  "required": true}, {"type": "double", "name": "Boxcox_diff", "required": true}]}'
+source: '{"tags": {"mlflow.user": "moaaz", "mlflow.source.name": "C:\\Users\\moaaz\\mlflow\\Scripts\\uvicorn",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

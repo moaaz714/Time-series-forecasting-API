@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/moaaz/Desktop/desktop%20folders/Me/Polystar%20internship/polystar%20code%201/MLFlow/mlruns/565498104851510115/models/m-6527c7e960964418aa7abbf5cc3aa1d5/artifacts
+creation_timestamp: 1757284561826
+experiment_id: '565498104851510115'
+last_updated_timestamp: 1757284561968
+model_id: m-6527c7e960964418aa7abbf5cc3aa1d5
+model_type: null
+name: Sarima
+source_run_id: 94b3ee6bd4f2484398e3d0231104ed69
+status: 3
+status_message: null

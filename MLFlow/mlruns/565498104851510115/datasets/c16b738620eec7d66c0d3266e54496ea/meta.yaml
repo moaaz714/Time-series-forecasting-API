@@ -1,0 +1,7 @@
+digest: fee9add1
+name: 'historico3años sheet0 reduced filterred '
+profile: '{"num_rows": 984, "num_elements": 1968}'
+schema: '{"mlflow_colspec": [{"type": "datetime", "name": "ds", "required": true},
+  {"type": "double", "name": "y", "required": true}]}'
+source: '{"uri": "polystar code 1\\MLFlow\\historico3a\u00f1os.xlsx"}'
+source_type: local

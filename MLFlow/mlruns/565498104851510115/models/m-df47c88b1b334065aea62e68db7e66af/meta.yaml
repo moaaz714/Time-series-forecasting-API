@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/moaaz/Desktop/desktop%20folders/Me/Polystar%20internship/polystar%20code%201/MLFlow/mlruns/565498104851510115/models/m-df47c88b1b334065aea62e68db7e66af/artifacts
+creation_timestamp: 1757585986920
+experiment_id: '565498104851510115'
+last_updated_timestamp: 1757585993513
+model_id: m-df47c88b1b334065aea62e68db7e66af
+model_type: null
+name: exultant-goat-359
+source_run_id: 60c1b10fc311471eb21e0c786a462453
+status: 2
+status_message: null

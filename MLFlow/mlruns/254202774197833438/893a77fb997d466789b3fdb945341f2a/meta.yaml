@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/254202774197833438/893a77fb997d466789b3fdb945341f2a/artifacts
+end_time: 1754620886851
+entry_point_name: ''
+experiment_id: '254202774197833438'
+lifecycle_stage: active
+run_id: 893a77fb997d466789b3fdb945341f2a
+run_name: legendary-mule-241
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754620877134
+status: 3
+tags: []
+user_id: moaaz
